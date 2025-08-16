@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884825518649",
+    "project_id": "appspps-5d63c",
+    "storage_bucket": "appspps-5d63c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884825518649:android:d8987218d7314e1ad313e8",
+        "android_client_info": {
+          "package_name": "com.login.app2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjhYAoJ_9pydRJVw-PJuhGU-3h_ztnsaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

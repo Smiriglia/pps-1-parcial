@@ -1,0 +1,37 @@
+name: login
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.4 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_auth: ^5.2.0
+  cupertino_icons: ^1.0.6
+  firebase_core: ^3.4.0
+  cloud_firestore: ^5.4.0
+  mobile_scanner: ^3.0.0
+  permission_handler: ^10.0.0
+  qrscan: ^0.3.3
+  google_fonts: ^4.0.3
+  animations: ^2.0.2
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
